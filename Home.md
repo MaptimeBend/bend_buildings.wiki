@@ -22,6 +22,8 @@ The OSM community is a little wary of "bulk imports," because they can introduce
 - Building heights? **Maybe**
 	- Andy is doing some geomancing to derive building heights from lidar data. Once this is done, we'll need to do some ground-truthing samples to develop a confidence interval for the derivation process. If we're satisfied with our confidence level, we'll include the attribute in the import.
 	- Additionally, it's possible that the county has data on number of floors for each taxlot, which could be used to derive rough building heights. Andy is going to investigate this and see how it could be done.
+- POI info?
+	- Check Deschutes County data and see if there is a POI layer we can join with buildings.
 - License? **TBD**
 	- Andy is going to figure out _exactly_ what the OSM community expects from a release letter from the city, and I'll contact them when I get it.
 - Task management **Yes**
